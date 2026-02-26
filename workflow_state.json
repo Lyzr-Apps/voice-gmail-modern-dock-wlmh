@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "voicemail_agent": {
+      "agent_id": "69a026e08ded04faf8347c20",
+      "name": "VoiceMail Agent",
+      "type": "voice",
+      "has_voice": true,
+      "has_gmail": true
+    }
+  }
+}

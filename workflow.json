@@ -1,0 +1,67 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Voice Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voicemail_agent",
+        "type": "Agent",
+        "label": "VoiceMail Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Voice Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voicemail_agent"
+      },
+      {
+        "source": "voicemail_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "voicemail_agent",
+      "agent_id": "69a026e08ded04faf8347c20",
+      "name": "VoiceMail Agent",
+      "type": "voice",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "tool_configs": [
+        {
+          "tool_name": "gmail",
+          "action_names": [
+            "GMAIL_FETCH_EMAILS",
+            "GMAIL_SEND_EMAIL",
+            "GMAIL_REPLY_TO_THREAD",
+            "GMAIL_SEARCH_PEOPLE",
+            "GMAIL_GET_CONTACTS",
+            "GMAIL_GET_PROFILE"
+          ],
+          "tool_source": "composio",
+          "persist_auth": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "agent_name": "VoiceMail Agent",
+  "agent_id": "69a026e08ded04faf8347c20",
+  "description": "Voice-enabled email assistant that interprets spoken commands to read, compose, send, search, and reply to emails via Gmail. Handles natural language email requests, confirms actions verbally, and manages conversational context across multi-turn interactions.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
